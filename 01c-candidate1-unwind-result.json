@@ -1,0 +1,31 @@
+{
+  "candidate": "1c",
+  "steps": [
+    {
+      "name": "start",
+      "wallet_SOL": "6.818304651",
+      "curve_complete": true,
+      "real_token_reserves": "0"
+    },
+    {
+      "name": "A migrated",
+      "pool": "CU7XmvnEGuouEfSgLGQAnKisoSiK6oQLpsJAqswwYWZM",
+      "poolBaseVault": "161211582406413",
+      "poolQuoteVault": "898940668",
+      "pool_virtual_quote": "172772590",
+      "S_pool": "172772590"
+    },
+    {
+      "name": "final",
+      "aSold": "569967046639968",
+      "wsol_received_lamports": "2567097558",
+      "wallet_SOL_end": "6.818294651",
+      "note": "SOL akhir belum termasuk WSOL di ATA user (unwrapping terpisah); total = SOL + WSOL ATA"
+    }
+  ],
+  "verdict": "DONE (lihat angka — loop 01b+01c)",
+  "mints": {
+    "A": "99bKtWj874FQrhHr6jk8f872UEenLjQ4xzeQLiJjfChV",
+    "pool": "CU7XmvnEGuouEfSgLGQAnKisoSiK6oQLpsJAqswwYWZM"
+  }
+}
