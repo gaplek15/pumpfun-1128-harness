@@ -1,0 +1,28 @@
+{
+  "candidate": "1b",
+  "steps": [
+    {
+      "name": "start",
+      "wallet_SOL": "7.319092001"
+    },
+    {
+      "name": "A pumped",
+      "aTokensHeld": "572436182442441",
+      "solSpent": "0.500005"
+    },
+    {
+      "name": "B bought cheap",
+      "aSpent": "100000000000000",
+      "bReceived": "622548917997237",
+      "baseline_comparison": "100e12 A di seed baseline (279.9e12) hanya dapat ~282.4e12 B; di seed murah dapat 622548917997237 B",
+      "seed_B": "71462650511836"
+    },
+    {
+      "name": "B sold back",
+      "aReceived_from_B_sale": "97530864197527",
+      "aHeld_after": "569967046639968",
+      "note": "ekspektasi wash: A kembali ~= spendA minus fee"
+    }
+  ],
+  "verdict": "ERROR: Simulation failed. \nMessage: Transaction simulation failed: Error processing Instruction 1: custom program error: 0x1775. \nLogs: \n[\n  \"Program ComputeBudget111111111111111111111111111111 invoke [1]\",\n  \"Program ComputeBudget111111111111111111111111111111 success\",\n  \"Program 6EF8rrecthR5Dkzon8Nwu78h"
+}
