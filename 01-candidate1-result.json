@@ -1,0 +1,110 @@
+{
+  "candidate": 1,
+  "steps": [
+    {
+      "name": "A created",
+      "mint": "99bKtWj874FQrhHr6jk8f872UEenLjQ4xzeQLiJjfChV",
+      "curve": "CsmzGFbQZ4D6Duz2ozVoyGA8Sa1jsXkeiF2hAs9pwLTH",
+      "virtual_quote_reserves": "300000000",
+      "virtual_token_reserves": "1073000000000000",
+      "depth": 0,
+      "S": "300000000"
+    },
+    {
+      "name": "B_base created (depth-1 baseline)",
+      "mint": "8BK8otongeyvMy7FuuhrXGrE1M3g3GKG8GhC9oWrxQa6",
+      "virtual_quote_reserves": "279899999951207",
+      "initial_virtual_quote_reserves": "279899999951207",
+      "depth": 1,
+      "quote_mint": "99bKtWj874FQrhHr6jk8f872UEenLjQ4xzeQLiJjfChV"
+    },
+    {
+      "name": "C_base created (depth-2 baseline)",
+      "mint": "ArSFTz2Gx91a81SBhfUocLQKyKYa8TvTSJrpZwyhndvf",
+      "virtual_quote_reserves": "279900000000000",
+      "initial_virtual_quote_reserves": "279900000000000",
+      "depth": 2,
+      "quote_mint": "8BK8otongeyvMy7FuuhrXGrE1M3g3GKG8GhC9oWrxQa6"
+    },
+    {
+      "name": "A pumped (bought 0.5 SOL)",
+      "solSpent": "0.500687375",
+      "aTokensHeld": "667496110701216",
+      "virtual_token_reserves": "405503889298784",
+      "virtual_quote_reserves": "793827159",
+      "real_token_reserves": "125603889298784",
+      "real_quote_reserves": "493827159",
+      "protocol_fees": "4222224",
+      "creator_fee": "1481482",
+      "S": "799530865"
+    },
+    {
+      "name": "B_pump created (depth-1 after pump)",
+      "mint": "HAegsbzeiVX5CxgkZ7MEaUGbRaUhaPyNVqHjDN9M7Tud",
+      "virtual_quote_reserves": "71462650511836",
+      "depth": 1
+    },
+    {
+      "name": "C_pump created (depth-2 after pump)",
+      "mint": "9inMjUMRB3Qw5wmFVVmzXNmZKDpGdRxAM1NpowEVdiUm",
+      "virtual_quote_reserves": "279900000000000",
+      "depth": 2
+    },
+    {
+      "name": "A unwound (sold all back)",
+      "solRecovered": "0.487649317",
+      "virtual_quote_reserves": "300000001",
+      "real_token_reserves": "793100000000000"
+    },
+    {
+      "name": "ANALYSIS",
+      "depth1": {
+        "seed_baseline_A": "279899999951207",
+        "seed_pumped_A": "71462650511836",
+        "ratio_pumped_over_baseline": "0.2553",
+        "seed_drop_pct": "74.47%",
+        "mispricing_value_SOL": "0.058277"
+      },
+      "depth2": {
+        "seed_baseline_B": "279900000000000",
+        "seed_pumped_B": "279900000000000",
+        "ratio_pumped_over_baseline": "1.0000",
+        "seed_drop_pct": "0.00%",
+        "mispricing_value_SOL": "0.000000"
+      },
+      "pump_net_cost_SOL": "0.013038",
+      "mints": {
+        "A": "99bKtWj874FQrhHr6jk8f872UEenLjQ4xzeQLiJjfChV",
+        "B_base": "8BK8otongeyvMy7FuuhrXGrE1M3g3GKG8GhC9oWrxQa6",
+        "C_base": "ArSFTz2Gx91a81SBhfUocLQKyKYa8TvTSJrpZwyhndvf",
+        "B_pump": "HAegsbzeiVX5CxgkZ7MEaUGbRaUhaPyNVqHjDN9M7Tud",
+        "C_pump": "9inMjUMRB3Qw5wmFVVmzXNmZKDpGdRxAM1NpowEVdiUm"
+      }
+    }
+  ],
+  "verdict": "TERBUKTI (seed manipulable, value > pump cost)",
+  "analysis": {
+    "depth1": {
+      "seed_baseline_A": "279899999951207",
+      "seed_pumped_A": "71462650511836",
+      "ratio_pumped_over_baseline": "0.2553",
+      "seed_drop_pct": "74.47%",
+      "mispricing_value_SOL": "0.058277"
+    },
+    "depth2": {
+      "seed_baseline_B": "279900000000000",
+      "seed_pumped_B": "279900000000000",
+      "ratio_pumped_over_baseline": "1.0000",
+      "seed_drop_pct": "0.00%",
+      "mispricing_value_SOL": "0.000000"
+    },
+    "pump_net_cost_SOL": "0.013038",
+    "mints": {
+      "A": "99bKtWj874FQrhHr6jk8f872UEenLjQ4xzeQLiJjfChV",
+      "B_base": "8BK8otongeyvMy7FuuhrXGrE1M3g3GKG8GhC9oWrxQa6",
+      "C_base": "ArSFTz2Gx91a81SBhfUocLQKyKYa8TvTSJrpZwyhndvf",
+      "B_pump": "HAegsbzeiVX5CxgkZ7MEaUGbRaUhaPyNVqHjDN9M7Tud",
+      "C_pump": "9inMjUMRB3Qw5wmFVVmzXNmZKDpGdRxAM1NpowEVdiUm"
+    }
+  }
+}
