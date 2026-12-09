@@ -1,0 +1,54 @@
+{
+  "solWithFees": [
+    {
+      "curve": "Buk7TxAHtcz61xKtKkJ3Y1GLv7A6sRf5TzBL8csBwf33",
+      "protocol_fees": "481664290",
+      "creator_fee": "169005246",
+      "complete": false,
+      "mint": "HRUtgUm6Sf8nEheDt2uYg7aEfnzzP2G9GoTutCar9hBw",
+      "baseAta": "GE1ti7drdr2ywSsBsyHPdfEaQ5iZbLbMWqK4exXYCjMD"
+    },
+    {
+      "curve": "CDGGXeSmd1zCwhBbQ845pNh25hEydMp7frgoYm52fADY",
+      "protocol_fees": "479355584",
+      "creator_fee": "168195172",
+      "complete": false,
+      "mint": "EtPWxtjyuFXLGKpLiUZhb7XRSt7xWxGjSd6iVGtTZhtr",
+      "baseAta": "68BacUiHK3YTMCwcrKGshLD7myUkc9hXau7WyDkTRTXw"
+    },
+    {
+      "curve": "3eFvHHhjZSA9oMSkEnacn1eaKS18xe4vAMgeB6ZsZnHT",
+      "protocol_fees": "465033812",
+      "creator_fee": "163169993",
+      "complete": false,
+      "mint": "B3Wt5hoP1jb5a6LVKmjuaBVBvwcjBwuWCfskQayLxJDz",
+      "baseAta": "4MqV6BaQxKAr2sKHwqzXQzN28pgUmZ9TMg4Wd9CpSiyj"
+    }
+  ],
+  "nearComplete": [
+    {
+      "curve": "8f2dA3pNrSPXQkk7cpCSpHCG51JVxoZoJartyxS24swM",
+      "real_token_reserves": "1",
+      "real_quote_reserves": "1469351843",
+      "protocol_fees": "0",
+      "mint": "6xJXBHzmoYobBTY4DpXi2nrBrwzQ7KTtdLJNZ4ZTfcKr",
+      "baseAta": "5V9MsnRqSDwXbd9eQTLMXy2CLHhnhy7QQ3nBH6nxQhSw"
+    },
+    {
+      "curve": "oks94ggEmRNeKikFZqbYzCeRh69C6FnLbPN2UY7gHsM",
+      "real_token_reserves": "4224",
+      "real_quote_reserves": "1469351866",
+      "protocol_fees": "0",
+      "mint": "24SdrUZ6ro9poZvKxunFvQsTr29UKG4yj2TDzF2rpump",
+      "baseAta": "F49RVcFvZmvoQbxJqg8Kn5o3kueacc6KCRtLZfrMqt8m"
+    },
+    {
+      "curve": "BAc31r7LykCpC98F14QLFGK1EoMgo8EPRLmDPJe9bGiL",
+      "real_token_reserves": "91010",
+      "real_quote_reserves": "1469351840",
+      "protocol_fees": "0",
+      "mint": "8rGog6J61nXDYAMa6dvbau9d6oSvv6YecPgA12dMuSk4",
+      "baseAta": "9REHaWgTakbPVzBgvuQJG8y1UmoL3Qz4yCjRMWYvuafB"
+    }
+  ]
+}
