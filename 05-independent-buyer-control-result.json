@@ -1,0 +1,901 @@
+{
+  "experiment": "independent later buyer + matched unmanipulated control",
+  "cluster": "devnet",
+  "rpc": "https://api.devnet.solana.com",
+  "program": "6EF8rrecthR5Dkzon8Nwu78hRvfCKubJ14M5uBEwF6P",
+  "started_at": "2026-12-17T14:21:19.111Z",
+  "params": {
+    "attacker_A_buy_lamports": "300000000",
+    "buyer_SOL_to_A_lamports": "200000000",
+    "attacker_A_to_B": "50000000000000",
+    "buyer_A_to_B": "100000000000000",
+    "fund_attacker_lamports": 1100000000,
+    "fund_buyer_lamports": 750000000,
+    "exit_rounds": 8
+  },
+  "txs": [
+    {
+      "label": "fund 4 fresh wallets (attacker 1.1 SOL x2, buyer 0.75 SOL x2)",
+      "signature": "3F73yHVadKjo1HS6yJhzKtYQRAAJQCKhrqqrWasxy4QhQbz8yfCD4NKieh1JCiqGdbP2KSoRHLwgi2UB2oWmXv15",
+      "fee_lamports": 5000,
+      "slot": 534088122,
+      "at": "2026-12-17T14:21:22.056Z"
+    },
+    {
+      "label": "manipulated create address lookup table for atomic tx (recentSlot=534088127)",
+      "signature": "4aqTcoky2BxXydttF8d8nsPdRXqPgKTJu9Uy6AgdHBbE1njtpwQTyPBJNkT6uSRSPNcFJzPUKBN9DAQHo2Vq1V2T",
+      "fee_lamports": 5000,
+      "slot": 534088132,
+      "at": "2026-12-17T14:21:24.305Z"
+    },
+    {
+      "label": "manipulated extend ALT (20/29 addresses)",
+      "signature": "5GFYDmihQKWcxqtEWiSBMkTbaHj9Bg3LVQoDE4rskixsz5EVbKDgdJ3LcoWCV7XT6skh9kJWGiPpqmYbqHTYSGNM",
+      "fee_lamports": 5000,
+      "slot": 534088139,
+      "at": "2026-12-17T14:21:25.730Z"
+    },
+    {
+      "label": "manipulated extend ALT (29/29 addresses)",
+      "signature": "3xKYBgk4XTHLegrPAfjbG1Y9TDZHj3DQXyPnchVTN46RfekHfVJMGqdUKbwb8dLQYsnS34AZovLynxM3zMzgHEUC",
+      "fee_lamports": 5000,
+      "slot": 534088144,
+      "at": "2026-12-17T14:21:26.822Z"
+    },
+    {
+      "label": "manipulated create A",
+      "signature": "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+      "fee_lamports": 10000,
+      "slot": 534088154,
+      "at": "2026-12-17T14:21:30.522Z"
+    },
+    {
+      "label": "manipulated ATOMIC attacker pumps A 0.3 SOL then creates B quoted in A (one v0 tx)",
+      "signature": "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+      "fee_lamports": 10000,
+      "slot": 534088492,
+      "at": "2026-12-17T14:22:50.347Z"
+    },
+    {
+      "label": "manipulated attacker buys B with 50e12 A (ATA creation bundled)",
+      "signature": "fruTj7aKxKzG1CjszMusrnLnQcoVDXDpmA2b36XB4bVhp9x46BRo1qLu6wuzRzWmZpDKU5Xpznq3GnLugVq86cG",
+      "fee_lamports": 5000,
+      "slot": 534088506,
+      "at": "2026-12-17T14:22:53.694Z"
+    },
+    {
+      "label": "manipulated LATER BUYER atomic: buys A with 0.2 SOL then buys B with 100e12 A (one tx)",
+      "signature": "5annF2oHCN1Bp7LkKg3ajBcKF18G3ACaZgVU58mynBbWUwowfMx88dj56iBvPpoBLwqhdEgnsyQqERBFPCq4aQCs",
+      "fee_lamports": 5000,
+      "slot": 534088518,
+      "at": "2026-12-17T14:22:57.943Z"
+    },
+    {
+      "label": "manipulated attacker sells ALL B then LATER BUYER sells ALL B (one tx, in that order)",
+      "signature": "2ma3vNmeo6JLB2rHXUCXxeHA3Yd1GLrtskkJDXwjM5sVS8L7JS2bV5bcrmdEAUtEGjBcY9BJ7k3oD8e8pWaLNqny",
+      "fee_lamports": 10000,
+      "slot": 534088538,
+      "at": "2026-12-17T14:23:01.367Z"
+    },
+    {
+      "label": "manipulated A exit pro-rata rounds 1-4 (one tx)",
+      "signature": "2VfMgiPRFGFkeKrj4mcVaMgLXuMWGkvj38JcVZZCv4T8qCRVvSGaXTS4dfvPhz5Y25L8F5WMGVBAJ8TeDg8cJBas",
+      "fee_lamports": 10000,
+      "slot": 534088555,
+      "at": "2026-12-17T14:23:08.303Z"
+    },
+    {
+      "label": "manipulated A exit pro-rata rounds 5-8 (one tx)",
+      "signature": "uRekmBSyNWYkYYbhCiVz412bowUcw8yE6YGz69c5H4DLhKF4kMqQks3H3GT5SMbsP7aMJVP6ydVi5ZBCa9AcXY1",
+      "fee_lamports": 10000,
+      "slot": 534088574,
+      "at": "2026-12-17T14:23:09.628Z"
+    },
+    {
+      "label": "manipulated attacker closes 2 empty ATAs (rent recovery)",
+      "signature": "4rW4aQ9KsN8BkWi3J7wDtFpP6Hb7qmuXd27cKojr9yjDinhn2YbXWqD6a1Hdkdjwc65iDcm2bQUBxgchTX6dgKjA",
+      "fee_lamports": 5000,
+      "slot": 534088583,
+      "at": "2026-12-17T14:23:12.091Z"
+    },
+    {
+      "label": "manipulated buyer closes 2 empty ATAs (rent recovery)",
+      "signature": "5pG2oFuSYwV4xR1ozyaAqUeDS5mD3KxgG7wFfyq7LeRJStRFwScuxNzdeRBEHsXaW1U38nWX38yd2AdPaBgbAtkz",
+      "fee_lamports": 5000,
+      "slot": 534088592,
+      "at": "2026-12-17T14:23:14.166Z"
+    },
+    {
+      "label": "control create address lookup table for atomic tx (recentSlot=534088608)",
+      "signature": "29pooaqxiEpo3mZQqip2PZ4JFXxUZuS98w3DwN5BD7osUBsigWkYfQQ7EpHP4zMPvT79oMaMFKvqJuxaWBPQS89f",
+      "fee_lamports": 5000,
+      "slot": 534088615,
+      "at": "2026-12-17T14:23:19.252Z"
+    },
+    {
+      "label": "control extend ALT (20/29 addresses)",
+      "signature": "4bJ3tBkFRok49PantyvAPNbEr3B4LvUxXXS2yURN4ysghz1nSDT4aDzcefkw2GLH4t1eMnW86Stm1JqCoMDKBrz9",
+      "fee_lamports": 5000,
+      "slot": 534088619,
+      "at": "2026-12-17T14:23:20.349Z"
+    },
+    {
+      "label": "control extend ALT (29/29 addresses)",
+      "signature": "4MM1V9eCp4tEzcj5NR7ouv9k1SvnAs5umK3AsZs7nAE5uRpbzgdPNvGtT1jb4q6Gr5JEAjxoARPd3s3PiUYwN7z1",
+      "fee_lamports": 5000,
+      "slot": 534088624,
+      "at": "2026-12-17T14:23:21.455Z"
+    },
+    {
+      "label": "control create A",
+      "signature": "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+      "fee_lamports": 10000,
+      "slot": 534088633,
+      "at": "2026-12-17T14:23:24.713Z"
+    },
+    {
+      "label": "control ATOMIC creates B quoted in A then attacker buys A 0.3 SOL (one v0 tx)",
+      "signature": "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+      "fee_lamports": 10000,
+      "slot": 534088968,
+      "at": "2026-12-17T14:24:44.052Z"
+    },
+    {
+      "label": "control attacker buys B with 50e12 A (ATA creation bundled)",
+      "signature": "xGzCyrewarTrVvB5g2Dc6LExKF71pyXi9Zxgo9htYNzCgoBFLXNhzhifFShmqGc8EfNBgJzuuD8bx3UhAMuWNoX",
+      "fee_lamports": 5000,
+      "slot": 534088983,
+      "at": "2026-12-17T14:24:47.513Z"
+    },
+    {
+      "label": "control LATER BUYER atomic: buys A with 0.2 SOL then buys B with 100e12 A (one tx)",
+      "signature": "4BoJZm3rkJA6Ydohk7VNAQNzg6GhKUE8p7TdBd8LuMQQzdZsbwE1JV4eLWnLDFAnQNSyn7Ku1EzKTRVV6hAqBe64",
+      "fee_lamports": 5000,
+      "slot": 534088996,
+      "at": "2026-12-17T14:24:50.393Z"
+    },
+    {
+      "label": "control attacker sells ALL B then LATER BUYER sells ALL B (one tx, in that order)",
+      "signature": "5Nyci7R5TX1NEzZNdV78nUzLNSNsd84XBb6YWdtaM2x9oAqdYGHFNjwWhcR2r6x1JSioeox2kebKmNSZj3y8KBT3",
+      "fee_lamports": 10000,
+      "slot": 534089017,
+      "at": "2026-12-17T14:24:55.332Z"
+    },
+    {
+      "label": "control A exit pro-rata rounds 1-4 (one tx)",
+      "signature": "2VAYisS76nmaQcG7zwWmE5BFS36SsTfPR8wPXJLQbbcwJ5C61zRiZ9yjg3cqLEnErRA8UigTZVMha13aQJaDmTBV",
+      "fee_lamports": 10000,
+      "slot": 534089033,
+      "at": "2026-12-17T14:25:00.558Z"
+    },
+    {
+      "label": "control A exit pro-rata rounds 5-8 (one tx)",
+      "signature": "4iv4jbu3iVjrpee7CNuDkDdHRAbiQFHQPqExVBPZ7umVbtvz5du6LMAmoNKebd8gjeYVceSvvHw5xErMXqNGEDht",
+      "fee_lamports": 10000,
+      "slot": 534089045,
+      "at": "2026-12-17T14:25:01.810Z"
+    },
+    {
+      "label": "control attacker closes 2 empty ATAs (rent recovery)",
+      "signature": "ME1aqVCoMcz5satiG9CiQJMrmHgYR7Kby1hkUfbsYC2MouioHn85fHnAYV5k2ojfrw8RUhA2m1nrrRAq9SyfpQb",
+      "fee_lamports": 5000,
+      "slot": 534089054,
+      "at": "2026-12-17T14:25:04.251Z"
+    },
+    {
+      "label": "control buyer closes 2 empty ATAs (rent recovery)",
+      "signature": "vuTb8z2JbaEHPYE9K4hDWUQCCBYoGYQbKMgmuhU8eADTSeefFGv8cUWAnWWUKYb3j538kT6ra9q8R8BuECnYDet",
+      "fee_lamports": 5000,
+      "slot": 534089064,
+      "at": "2026-12-17T14:25:06.327Z"
+    },
+    {
+      "label": "sweep manipulated attacker back to funder",
+      "signature": "3987yLxTsgsWpuXMQKgQpYhDJAehhPvWveCnWmNMAjzKFuT9WomqnUaPKLTdWxcQiDr4pEGhpY8wpwvWABMbr1k6",
+      "fee_lamports": 5000,
+      "slot": 534089076,
+      "at": "2026-12-17T14:25:08.883Z"
+    },
+    {
+      "label": "sweep manipulated buyer back to funder",
+      "signature": "Ms7vPU5HfSci7ExTsefP8kBG2A2FQkZx9NgGz3QfEDTXcjoxYCUcwfPEsa3uS8utzjyBbzeiGAoMRFPR8Kccmvg",
+      "fee_lamports": 5000,
+      "slot": 534089083,
+      "at": "2026-12-17T14:25:10.474Z"
+    },
+    {
+      "label": "sweep control attacker back to funder",
+      "signature": "3e4A7q9irFipm7oJScKRszaSUrNiA8CRHbafDqYWecUvvVDtrHwe9ri1oKw4o1HHVNGA7zbEVPw1qC8LtrjfHZtL",
+      "fee_lamports": 5000,
+      "slot": 534089088,
+      "at": "2026-12-17T14:25:12.019Z"
+    },
+    {
+      "label": "sweep control buyer back to funder",
+      "signature": "2yX7a5GRoAfFVTPN2BexjH8wdeNwqasuAvFR8enTmYncrft8i3C2PbqAn7iHhMgan4kcuF9xcNZ7s6YBFmuq6gAu",
+      "fee_lamports": 5000,
+      "slot": 534089096,
+      "at": "2026-12-17T14:25:13.606Z"
+    }
+  ],
+  "arms": {
+    "manipulated": {
+      "manipulated": true,
+      "attacker": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+      "buyer": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+      "steps": {
+        "A_pre_state": {
+          "virtual_quote_reserves_lamports": "300000000",
+          "virtual_token_reserves": "1073000000000000",
+          "real_quote_reserves_lamports": "0",
+          "bot_cycle_history": {
+            "curve": "FhzbqDkDDUQTJWnm7ShdChPkfZ1X834ye5KMSCRyyhyN",
+            "signatures": [
+              "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y"
+            ],
+            "with_slots": [
+              {
+                "signature": "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+                "slot": 534088154,
+                "err": null
+              }
+            ],
+            "extra": []
+          }
+        },
+        "curve_history_after_atomic": {
+          "A": {
+            "curve": "FhzbqDkDDUQTJWnm7ShdChPkfZ1X834ye5KMSCRyyhyN",
+            "signatures": [
+              "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+              "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX"
+            ],
+            "with_slots": [
+              {
+                "signature": "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+                "slot": 534088154,
+                "err": null
+              },
+              {
+                "signature": "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+                "slot": 534088492,
+                "err": null
+              }
+            ],
+            "extra": []
+          },
+          "B": {
+            "curve": "8W7FNgnB45MWSy7HA1aUQecAe91A8LYZ5RPWURB5MZpo",
+            "signatures": [
+              "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX"
+            ],
+            "with_slots": [
+              {
+                "signature": "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+                "slot": 534088492,
+                "err": null
+              }
+            ],
+            "extra": []
+          }
+        },
+        "attacker_A_buy": {
+          "before": {
+            "label": "manipulated attacker before atomic A-buy/B-create",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 1094320300,
+            "wsol_lamports": null,
+            "A_balance": null,
+            "B_balance": null
+          },
+          "after": {
+            "label": "manipulated attacker after atomic A-buy/B-create",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 789301925,
+            "wsol_lamports": null,
+            "A_balance": "533167700689805",
+            "B_balance": null
+          },
+          "A_acquired": "533167700689805",
+          "A_curve_virtual_quote_lamports": "596296296",
+          "A_curve_virtual_token": "539832299310195",
+          "A_curve_complete": false
+        },
+        "B_created": {
+          "initial_virtual_quote_reserves_A": "110858410661412",
+          "virtual_quote_reserves_A": "110858410661412",
+          "virtual_token_reserves": "1073000000000000",
+          "depth": 1,
+          "quote_mint": "2uMdBQPcQjRqXw75TQkrnkgakXCa9jMMfuNMuZzNcAkQ"
+        },
+        "attacker_B_buy": {
+          "A_spent": "50000000000000",
+          "B_received": "330674499166611",
+          "before": {
+            "label": "manipulated attacker before B buy",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 789301925,
+            "wsol_lamports": null,
+            "A_balance": "533167700689805",
+            "B_balance": null
+          },
+          "after": {
+            "label": "manipulated attacker after B buy",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 787762225,
+            "wsol_lamports": null,
+            "A_balance": "483167700689805",
+            "B_balance": "330674499166611"
+          }
+        },
+        "curve_history_before_buyer": {
+          "curve": "FhzbqDkDDUQTJWnm7ShdChPkfZ1X834ye5KMSCRyyhyN",
+          "signatures": [
+            "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+            "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX"
+          ],
+          "with_slots": [
+            {
+              "signature": "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+              "slot": 534088154,
+              "err": null
+            },
+            {
+              "signature": "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+              "slot": 534088492,
+              "err": null
+            }
+          ],
+          "extra": []
+        },
+        "buyer_buys": {
+          "A_acquired_for_0_2_SOL": "134328409331373",
+          "A_spent_on_B": "100000000000000",
+          "B_received": "283066572463319",
+          "before": {
+            "label": "manipulated buyer before atomic SOL->A->B",
+            "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+            "native_lamports": 750000000,
+            "wsol_lamports": null,
+            "A_balance": null,
+            "B_balance": null
+          },
+          "after": {
+            "label": "manipulated buyer after atomic SOL->A->B",
+            "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "34328409331373",
+            "B_balance": "283066572463319"
+          }
+        },
+        "B_curve_after_buyer_buy": {
+          "virtual_quote_A": "259006558809557",
+          "virtual_token": "459258928370070",
+          "real_token_reserves": "179358928370070",
+          "real_quote_A": "148148148148145",
+          "complete": false
+        },
+        "attacker_B_sell": {
+          "B_sold": "330674499166611",
+          "A_received": "107067602617499",
+          "before": {
+            "label": "manipulated attacker before B sell",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 787762225,
+            "wsol_lamports": null,
+            "A_balance": "483167700689805",
+            "B_balance": "330674499166611"
+          },
+          "after": {
+            "label": "manipulated attacker after B sell",
+            "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+            "native_lamports": 787752225,
+            "wsol_lamports": null,
+            "A_balance": "590235303307304",
+            "B_balance": "0"
+          }
+        },
+        "buyer_B_sell": {
+          "B_sold": "283066572463319",
+          "A_received": "39228693678791",
+          "before": {
+            "label": "manipulated buyer before B sell",
+            "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "34328409331373",
+            "B_balance": "283066572463319"
+          },
+          "after": {
+            "label": "manipulated buyer after B sell",
+            "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "73557103010164",
+            "B_balance": "0"
+          }
+        },
+        "A_exit": {
+          "attacker_A_start": "590235303307304",
+          "buyer_A_start": "73557103010164",
+          "rounds": [
+            {
+              "round": 1,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 2,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 3,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 4,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 5,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 6,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 7,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876270"
+            },
+            {
+              "round": 8,
+              "attacker_chunk_A": "73779412913413",
+              "buyer_chunk_A": "9194637876274"
+            }
+          ]
+        },
+        "curve_history_final": {
+          "curve": "FhzbqDkDDUQTJWnm7ShdChPkfZ1X834ye5KMSCRyyhyN",
+          "signatures": [
+            "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+            "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+            "5annF2oHCN1Bp7LkKg3ajBcKF18G3ACaZgVU58mynBbWUwowfMx88dj56iBvPpoBLwqhdEgnsyQqERBFPCq4aQCs",
+            "2VfMgiPRFGFkeKrj4mcVaMgLXuMWGkvj38JcVZZCv4T8qCRVvSGaXTS4dfvPhz5Y25L8F5WMGVBAJ8TeDg8cJBas",
+            "uRekmBSyNWYkYYbhCiVz412bowUcw8yE6YGz69c5H4DLhKF4kMqQks3H3GT5SMbsP7aMJVP6ydVi5ZBCa9AcXY1"
+          ],
+          "with_slots": [
+            {
+              "signature": "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+              "slot": 534088154,
+              "err": null
+            },
+            {
+              "signature": "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+              "slot": 534088492,
+              "err": null
+            },
+            {
+              "signature": "5annF2oHCN1Bp7LkKg3ajBcKF18G3ACaZgVU58mynBbWUwowfMx88dj56iBvPpoBLwqhdEgnsyQqERBFPCq4aQCs",
+              "slot": 534088518,
+              "err": null
+            },
+            {
+              "signature": "2VfMgiPRFGFkeKrj4mcVaMgLXuMWGkvj38JcVZZCv4T8qCRVvSGaXTS4dfvPhz5Y25L8F5WMGVBAJ8TeDg8cJBas",
+              "slot": 534088555,
+              "err": null
+            },
+            {
+              "signature": "uRekmBSyNWYkYYbhCiVz412bowUcw8yE6YGz69c5H4DLhKF4kMqQks3H3GT5SMbsP7aMJVP6ydVi5ZBCa9AcXY1",
+              "slot": 534088574,
+              "err": null
+            }
+          ],
+          "extra": []
+        }
+      },
+      "snapshots": [
+        {
+          "label": "manipulated attacker after funding (baseline)",
+          "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+          "native_lamports": 1100000000,
+          "wsol_lamports": null
+        },
+        {
+          "label": "manipulated buyer after funding (baseline)",
+          "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+          "native_lamports": 750000000,
+          "wsol_lamports": null
+        }
+      ],
+      "mintA": "2uMdBQPcQjRqXw75TQkrnkgakXCa9jMMfuNMuZzNcAkQ",
+      "mintB": "6AA7RFurgcxnymMyVNLW1TFFxkVBe7HBgCtkC6HiDM2j",
+      "lookup_table": "DmwkXbsy5TFvDeWWAMf99DPSWkCyJLcaWbhkdDGMNoW8",
+      "_allowedA": [
+        "4XkxX4AmKzf5TC4M6LxizP2aCroLjFKzs6mhYBwB2x7yX4i9iNVBw6sZwdRp1WYrBwCNRfKDFxU1FtzKnVSdHc6Y",
+        "2MoJMbMamXherszmT7HTUiYGAtPPToGQxsBAJdXPuXhGx5EHHWBvmKJ5TR6hCgWdpj7K37u8eDQNBwTQNVyeR8VX",
+        "5annF2oHCN1Bp7LkKg3ajBcKF18G3ACaZgVU58mynBbWUwowfMx88dj56iBvPpoBLwqhdEgnsyQqERBFPCq4aQCs",
+        "2VfMgiPRFGFkeKrj4mcVaMgLXuMWGkvj38JcVZZCv4T8qCRVvSGaXTS4dfvPhz5Y25L8F5WMGVBAJ8TeDg8cJBas",
+        "uRekmBSyNWYkYYbhCiVz412bowUcw8yE6YGz69c5H4DLhKF4kMqQks3H3GT5SMbsP7aMJVP6ydVi5ZBCa9AcXY1"
+      ],
+      "final_attacker": {
+        "label": "manipulated attacker FINAL",
+        "wallet": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+        "native_lamports": 1228323245,
+        "wsol_lamports": null,
+        "A_balance": null,
+        "B_balance": null
+      },
+      "final_buyer": {
+        "label": "manipulated buyer FINAL",
+        "wallet": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+        "native_lamports": 596874484,
+        "wsol_lamports": null,
+        "A_balance": null,
+        "B_balance": null
+      },
+      "net_attacker_lamports_vs_funded": "128323245",
+      "net_buyer_lamports_vs_funded": "-153125516"
+    },
+    "control": {
+      "manipulated": false,
+      "attacker": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+      "buyer": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+      "steps": {
+        "A_pre_state": {
+          "virtual_quote_reserves_lamports": "300000000",
+          "virtual_token_reserves": "1073000000000000",
+          "real_quote_reserves_lamports": "0",
+          "bot_cycle_history": {
+            "curve": "2w3EMWRiCA8afQ36KTwDYxYGLxMtkFzWRey54gdFzEtp",
+            "signatures": [
+              "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u"
+            ],
+            "with_slots": [
+              {
+                "signature": "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+                "slot": 534088633,
+                "err": null
+              }
+            ],
+            "extra": []
+          }
+        },
+        "curve_history_after_atomic": {
+          "A": {
+            "curve": "2w3EMWRiCA8afQ36KTwDYxYGLxMtkFzWRey54gdFzEtp",
+            "signatures": [
+              "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+              "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz"
+            ],
+            "with_slots": [
+              {
+                "signature": "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+                "slot": 534088633,
+                "err": null
+              },
+              {
+                "signature": "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+                "slot": 534088968,
+                "err": null
+              }
+            ],
+            "extra": []
+          },
+          "B": {
+            "curve": "EfAuuJbxUBLKPrfwQbiEzGpAPDBfCoG3BrGXH4gf4e8Y",
+            "signatures": [
+              "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz"
+            ],
+            "with_slots": [
+              {
+                "signature": "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+                "slot": 534088968,
+                "err": null
+              }
+            ],
+            "extra": []
+          }
+        },
+        "attacker_A_buy": {
+          "before": {
+            "label": "control attacker before atomic A-buy/B-create",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 1094330600,
+            "wsol_lamports": null,
+            "A_balance": null,
+            "B_balance": null
+          },
+          "after": {
+            "label": "control attacker after atomic A-buy/B-create",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 789322525,
+            "wsol_lamports": null,
+            "A_balance": "533167700689805",
+            "B_balance": null
+          },
+          "A_acquired": "533167700689805",
+          "A_curve_virtual_quote_lamports": "596296296",
+          "A_curve_virtual_token": "539832299310195",
+          "A_curve_complete": false
+        },
+        "B_created": {
+          "initial_virtual_quote_reserves_A": "279899999951207",
+          "virtual_quote_reserves_A": "279899999951207",
+          "virtual_token_reserves": "1073000000000000",
+          "depth": 1,
+          "quote_mint": "6tmeoqGPoNHRme1Vo1cUMFb5nsXoZaciE4yxnyxcCKhU"
+        },
+        "attacker_B_buy": {
+          "A_spent": "50000000000000",
+          "B_received": "160918419783959",
+          "before": {
+            "label": "control attacker before B buy",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 789322525,
+            "wsol_lamports": null,
+            "A_balance": "533167700689805",
+            "B_balance": null
+          },
+          "after": {
+            "label": "control attacker after B buy",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 787782825,
+            "wsol_lamports": null,
+            "A_balance": "483167700689805",
+            "B_balance": "160918419783959"
+          }
+        },
+        "curve_history_before_buyer": {
+          "curve": "2w3EMWRiCA8afQ36KTwDYxYGLxMtkFzWRey54gdFzEtp",
+          "signatures": [
+            "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+            "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz"
+          ],
+          "with_slots": [
+            {
+              "signature": "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+              "slot": 534088633,
+              "err": null
+            },
+            {
+              "signature": "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+              "slot": 534088968,
+              "err": null
+            }
+          ],
+          "extra": []
+        },
+        "buyer_buys": {
+          "A_acquired_for_0_2_SOL": "134328409331373",
+          "A_spent_on_B": "100000000000000",
+          "B_received": "210448595045554",
+          "before": {
+            "label": "control buyer before atomic SOL->A->B",
+            "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+            "native_lamports": 750000000,
+            "wsol_lamports": null,
+            "A_balance": null,
+            "B_balance": null
+          },
+          "after": {
+            "label": "control buyer after atomic SOL->A->B",
+            "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "34328409331373",
+            "B_balance": "210448595045554"
+          }
+        },
+        "B_curve_after_buyer_buy": {
+          "virtual_quote_A": "428048148099352",
+          "virtual_token": "701632985170487",
+          "real_token_reserves": "421732985170487",
+          "real_quote_A": "148148148148145",
+          "complete": false
+        },
+        "attacker_B_sell": {
+          "B_sold": "160918419783959",
+          "A_received": "78858860814671",
+          "before": {
+            "label": "control attacker before B sell",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 787782825,
+            "wsol_lamports": null,
+            "A_balance": "483167700689805",
+            "B_balance": "160918419783959"
+          },
+          "after": {
+            "label": "control attacker after B sell",
+            "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+            "native_lamports": 787772825,
+            "wsol_lamports": null,
+            "A_balance": "562026561504476",
+            "B_balance": "0"
+          }
+        },
+        "buyer_B_sell": {
+          "B_sold": "210448595045554",
+          "A_received": "67437435481617",
+          "before": {
+            "label": "control buyer before B sell",
+            "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "34328409331373",
+            "B_balance": "210448595045554"
+          },
+          "after": {
+            "label": "control buyer after B sell",
+            "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+            "native_lamports": 547777925,
+            "wsol_lamports": null,
+            "A_balance": "101765844812990",
+            "B_balance": "0"
+          }
+        },
+        "A_exit": {
+          "attacker_A_start": "562026561504476",
+          "buyer_A_start": "101765844812990",
+          "rounds": [
+            {
+              "round": 1,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 2,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 3,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 4,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 5,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 6,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 7,
+              "attacker_chunk_A": "70253320188059",
+              "buyer_chunk_A": "12720730601623"
+            },
+            {
+              "round": 8,
+              "attacker_chunk_A": "70253320188063",
+              "buyer_chunk_A": "12720730601629"
+            }
+          ]
+        },
+        "curve_history_final": {
+          "curve": "2w3EMWRiCA8afQ36KTwDYxYGLxMtkFzWRey54gdFzEtp",
+          "signatures": [
+            "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+            "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+            "4BoJZm3rkJA6Ydohk7VNAQNzg6GhKUE8p7TdBd8LuMQQzdZsbwE1JV4eLWnLDFAnQNSyn7Ku1EzKTRVV6hAqBe64",
+            "2VAYisS76nmaQcG7zwWmE5BFS36SsTfPR8wPXJLQbbcwJ5C61zRiZ9yjg3cqLEnErRA8UigTZVMha13aQJaDmTBV",
+            "4iv4jbu3iVjrpee7CNuDkDdHRAbiQFHQPqExVBPZ7umVbtvz5du6LMAmoNKebd8gjeYVceSvvHw5xErMXqNGEDht"
+          ],
+          "with_slots": [
+            {
+              "signature": "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+              "slot": 534088633,
+              "err": null
+            },
+            {
+              "signature": "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+              "slot": 534088968,
+              "err": null
+            },
+            {
+              "signature": "4BoJZm3rkJA6Ydohk7VNAQNzg6GhKUE8p7TdBd8LuMQQzdZsbwE1JV4eLWnLDFAnQNSyn7Ku1EzKTRVV6hAqBe64",
+              "slot": 534088996,
+              "err": null
+            },
+            {
+              "signature": "2VAYisS76nmaQcG7zwWmE5BFS36SsTfPR8wPXJLQbbcwJ5C61zRiZ9yjg3cqLEnErRA8UigTZVMha13aQJaDmTBV",
+              "slot": 534089033,
+              "err": null
+            },
+            {
+              "signature": "4iv4jbu3iVjrpee7CNuDkDdHRAbiQFHQPqExVBPZ7umVbtvz5du6LMAmoNKebd8gjeYVceSvvHw5xErMXqNGEDht",
+              "slot": 534089045,
+              "err": null
+            }
+          ],
+          "extra": []
+        }
+      },
+      "snapshots": [
+        {
+          "label": "control attacker after funding (baseline)",
+          "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+          "native_lamports": 1100000000,
+          "wsol_lamports": null
+        },
+        {
+          "label": "control buyer after funding (baseline)",
+          "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+          "native_lamports": 750000000,
+          "wsol_lamports": null
+        }
+      ],
+      "mintA": "6tmeoqGPoNHRme1Vo1cUMFb5nsXoZaciE4yxnyxcCKhU",
+      "mintB": "EbB6GtJUsd4ZEQTXG3tnYfBHUsrubxatEwnfnPeVcfDA",
+      "lookup_table": "4CNRW3HxfmSA4y2dpTETxtgQD9BPRD9SVJEGvvTCwuVB",
+      "_allowedA": [
+        "5CpznHL6jhwTwRGnfTrTUn4ZYubTvrSGPhZDqbUPwnh9hZDwUqY2GZ9mNeMsyyj22LV7ZZfqLwhwdM3Aibmq6h5u",
+        "4fKmBrUHHDD8CzSEHAoZtr87D3FnJMC3SiZcVUQnuAMQxAcuUYhbBJvdg8VA1YorEXYf2nqTJEGKB3EjEZJmo5dz",
+        "4BoJZm3rkJA6Ydohk7VNAQNzg6GhKUE8p7TdBd8LuMQQzdZsbwE1JV4eLWnLDFAnQNSyn7Ku1EzKTRVV6hAqBe64",
+        "2VAYisS76nmaQcG7zwWmE5BFS36SsTfPR8wPXJLQbbcwJ5C61zRiZ9yjg3cqLEnErRA8UigTZVMha13aQJaDmTBV",
+        "4iv4jbu3iVjrpee7CNuDkDdHRAbiQFHQPqExVBPZ7umVbtvz5du6LMAmoNKebd8gjeYVceSvvHw5xErMXqNGEDht"
+      ],
+      "final_attacker": {
+        "label": "control attacker FINAL",
+        "wallet": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+        "native_lamports": 1209732075,
+        "wsol_lamports": null,
+        "A_balance": null,
+        "B_balance": null
+      },
+      "final_buyer": {
+        "label": "control buyer FINAL",
+        "wallet": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL",
+        "native_lamports": 615486256,
+        "wsol_lamports": null,
+        "A_balance": null,
+        "B_balance": null
+      },
+      "net_attacker_lamports_vs_funded": "109732075",
+      "net_buyer_lamports_vs_funded": "-134513744"
+    }
+  },
+  "wallets": {
+    "funder": "284nsKDhjEh8Xg9YVNzeapEPeq6KVtRBxCiZtPZZ34PJ",
+    "manipulated_attacker": "GPtcSeKseDrNcRKpwpnrgmtnbdtYWqCBqwbLxa9F1tY2",
+    "manipulated_buyer": "H1BAMUFkTVZriX6ZwiNkvQHFDKoaZQb6Z7BuEcNrt9AZ",
+    "control_attacker": "BDr65c4wnQSysjcAKMJvWx5Bo1iNED6iovp6pBqQoKZ4",
+    "control_buyer": "FDXpxNdxpiAMFR4AfwCoK7g4rq8jxeg5Vt9QdSGnAhuL"
+  },
+  "analysis": {
+    "seed_manipulated_A": "110858410661412",
+    "seed_control_A": "279899999951207",
+    "seed_ratio": 0.39606434684079017,
+    "seed_drop_pct": 60.39356531592098,
+    "attacker_B_received_manipulated": "330674499166611",
+    "attacker_B_received_control": "160918419783959",
+    "buyer_B_received_manipulated": "283066572463319",
+    "buyer_B_received_control": "210448595045554",
+    "attacker_A_from_B_sale_manipulated": "107067602617499",
+    "attacker_A_from_B_sale_control": "78858860814671",
+    "buyer_A_from_B_sale_manipulated": "39228693678791",
+    "buyer_A_from_B_sale_control": "67437435481617",
+    "net_attacker_manipulated_lamports": "128323245",
+    "net_attacker_control_lamports": "109732075",
+    "net_buyer_manipulated_lamports": "-153125516",
+    "net_buyer_control_lamports": "-134513744",
+    "diff_in_diff_attacker_lamports": "18591170",
+    "diff_in_diff_buyer_lamports": "-18611772"
+  },
+  "finished_at": "2026-12-17T14:25:07.219Z"
+}
